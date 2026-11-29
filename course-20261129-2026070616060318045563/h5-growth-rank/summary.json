@@ -1,0 +1,872 @@
+{
+  "outputSlug": "course-20261129-2026070616060318045563",
+  "childName": "赵林苒",
+  "className": "赵林苒真实小组",
+  "courseTitle": "第10讲-用符号解题",
+  "teacher": "小熊老师",
+  "courseTime": "11月29日 02:20-04:50",
+  "courseDateLabel": "11月29日",
+  "heroMessage": "每一次认真完成，都是成长的闪光时刻",
+  "stats": {
+    "completeRate": 100,
+    "accuracy": 90,
+    "averageAccuracy": 68.6,
+    "likes": 22,
+    "handUpCount": 0,
+    "homeworkScore": 0,
+    "pretestScore": 20,
+    "pretestName": "数学思想解行程综合-第九次课测",
+    "hasPretest": true,
+    "allCardCorrect": false,
+    "cardCount": 10,
+    "isLate": 0,
+    "isAttend": 1,
+    "engagementRatio": 1.1619444444444444,
+    "courseDuration": 120,
+    "attendanceDuration": 139,
+    "stageDuration": 139,
+    "engagementRate": 100,
+    "highestLikes": 23,
+    "highestHomeworkScore": 100,
+    "highestPretestScore": 25
+  },
+  "rankInfo": {
+    "classRank": 1448,
+    "classTotal": 2541,
+    "groupRank": 1,
+    "groupTotal": 1,
+    "growthScore": 21,
+    "classTiedCount": 356,
+    "groupTiedCount": 1,
+    "nextGoalRank": 5,
+    "scoreGapToTop": 84,
+    "label": "完成率100% · 正确率领先",
+    "encouragement": "已经进入小组前排啦！当前在 2541 位同学中排第 1448，距离前 5 还差 84 分，再多一点细心和互动，就很有机会继续往前冲。"
+  },
+  "groupTop10": [
+    {
+      "rank": 1,
+      "name": "赵林苒",
+      "score": 21,
+      "tiedCount": 1,
+      "tag": "本次主角",
+      "classRank": 1448
+    }
+  ],
+  "groupNames": [
+    "赵林苒"
+  ],
+  "goals": [
+    "保持完成率 100%",
+    "正确率稳定在 90%+",
+    "课堂点赞挑战 30+",
+    "作业冲刺 90+"
+  ],
+  "scoreRules": [
+    {
+      "key": "homeworkScore",
+      "label": "作业分",
+      "score": 80,
+      "normalizer": "classMax"
+    },
+    {
+      "key": "pretestScore",
+      "label": "学前测",
+      "score": 20,
+      "normalizer": "classMax"
+    }
+  ],
+  "bonusRules": [
+    {
+      "key": "perfectCard",
+      "label": "🌟 答题全对",
+      "score": 3
+    },
+    {
+      "key": "interactionTop3",
+      "label": "🌟 互动先锋",
+      "score": 2
+    },
+    {
+      "key": "perfectHomework",
+      "label": "🌟 满分作业",
+      "score": 2
+    },
+    {
+      "key": "noLate",
+      "label": "🌟 全程未迟到",
+      "score": 3
+    }
+  ],
+  "bonusMax": 10,
+  "growthBreakdown": [
+    {
+      "key": "homeworkScore",
+      "label": "作业分",
+      "actualScore": 0,
+      "fullScore": 80,
+      "gap": 80,
+      "rawValue": 0,
+      "benchmark": 100
+    },
+    {
+      "key": "pretestScore",
+      "label": "学前测",
+      "actualScore": 16,
+      "fullScore": 20,
+      "gap": 4,
+      "rawValue": 20,
+      "benchmark": 25
+    }
+  ],
+  "bonusBreakdown": [
+    {
+      "key": "perfectCard",
+      "label": "🌟 答题全对",
+      "hit": false,
+      "score": 0,
+      "fullScore": 3
+    },
+    {
+      "key": "interactionTop3",
+      "label": "🌟 互动先锋",
+      "hit": true,
+      "score": 2,
+      "fullScore": 2
+    },
+    {
+      "key": "perfectHomework",
+      "label": "🌟 满分作业",
+      "hit": false,
+      "score": 0,
+      "fullScore": 2
+    },
+    {
+      "key": "noLate",
+      "label": "🌟 全程未迟到",
+      "hit": true,
+      "score": 3,
+      "fullScore": 3
+    }
+  ],
+  "mainScore": 16,
+  "bonusScore": 5,
+  "scoreRuleSummary": "成长积分 = 主积分（作业 80 + 学前测 20 = 100 分）+ 彩蛋（最多 +10 分），理论最高 110 分。正确率、课堂互动和课堂参与仅用于展示或彩蛋奖励，不计入主积分。",
+  "commentary": "赵林苒，这节课你完成率 100%，正确率 90%，已经超过平均水平。你当前排在小组第 1 名，说明认真投入已经开始被看见。下一次如果把课堂互动和作业细心度再往前推一小步，就更有机会冲进前 5 名。继续保持，认真学习的你正在发光。",
+  "interactionSummary": "本课点赞 22 次，全班互动排名第 189。距离课堂互动 30+ 目标只差一点点，下次继续大胆举手、积极参与。",
+  "extraRanks": {
+    "classGrowth": "全班成长榜第 1448 / 2541",
+    "groupGrowth": "小组成长榜第 1 / 1",
+    "classInteraction": "全班互动榜第 189 / 2541",
+    "classAccuracy": "全班正确率榜第 82 / 2541",
+    "classHomework": "全班作业分榜第 -- / 1228"
+  },
+  "top3": [
+    {
+      "rank": 1,
+      "name": "刘梓萱",
+      "likes": 23,
+      "label": "成长榜前排"
+    },
+    {
+      "rank": 1,
+      "name": "节昕暄",
+      "likes": 23,
+      "label": "成长榜前排"
+    },
+    {
+      "rank": 1,
+      "name": "卓睿",
+      "likes": 23,
+      "label": "成长榜前排"
+    }
+  ],
+  "growthTop20": [
+    {
+      "rank": 1,
+      "name": "李若依",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "刘梓萱",
+      "mainScore": 100,
+      "bonusScore": 10,
+      "growthScore": 110,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "牛子睿",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "李梓玉",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "张景程",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "节昕暄",
+      "mainScore": 100,
+      "bonusScore": 10,
+      "growthScore": 110,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "王梓恒",
+      "mainScore": 100,
+      "bonusScore": 5,
+      "growthScore": 105,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "冯语梵",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "费翊涵",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "卓睿",
+      "mainScore": 100,
+      "bonusScore": 10,
+      "growthScore": 110,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "周瑾瑜",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "武艺超",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "徐子豪",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "耿思为",
+      "mainScore": 100,
+      "bonusScore": 5,
+      "growthScore": 105,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "冯均玥",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "郑紫悦",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "小叮当",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "梁梦语",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "徐荻洋",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    },
+    {
+      "rank": 1,
+      "name": "邢宸源",
+      "mainScore": 100,
+      "bonusScore": 7,
+      "growthScore": 107,
+      "score": 100,
+      "tiedCount": 267,
+      "tag": "稳定领跑"
+    }
+  ],
+  "interactionTop20": [
+    {
+      "rank": 1,
+      "name": "刘梓萱",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "节昕暄",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "卓睿",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "周瑾瑜",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "郑紫悦",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "小叮当",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "高润崎",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "伍荣峻",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "刘佳怡",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "周奕桐",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "赵婉妤",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "姚奕帆",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "曲玥潼",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "沈泽宇",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "罗梓鸣",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "刘睿彤",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "史博衍",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "陈稣",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "郑淇",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    },
+    {
+      "rank": 1,
+      "name": "牛翌玮",
+      "value": 23,
+      "tiedCount": 188,
+      "unit": "点赞",
+      "tag": "课堂互动"
+    }
+  ],
+  "accuracyTop20": [
+    {
+      "rank": 1,
+      "name": "刘梓萱",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "节昕暄",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "卓睿",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "高润崎",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "伍荣峻",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "姚奕帆",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "沈泽宇",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "罗梓鸣",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "郑淇",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "牛翌玮",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "张洋溢",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "杨庆安",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "周周",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "彭睿",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "丁瑞旭",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "王麟逍",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "王语安",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "梅雅涵",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "何佩翎",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    },
+    {
+      "rank": 1,
+      "name": "林泰岳",
+      "value": 100,
+      "tiedCount": 81,
+      "unit": "%",
+      "tag": "答题正确率"
+    }
+  ],
+  "homeworkTop20": [
+    {
+      "rank": 1,
+      "name": "李若依",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "刘梓萱",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "牛子睿",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "李梓玉",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "张景程",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "节昕暄",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "王梓恒",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "冯语梵",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "费翊涵",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "卓睿",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "周瑾瑜",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "武艺超",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "徐子豪",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "耿思为",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "冯均玥",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "郑紫悦",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "小叮当",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "梁梦语",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "徐荻洋",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    },
+    {
+      "rank": 1,
+      "name": "邢宸源",
+      "value": 100,
+      "tiedCount": 1167,
+      "unit": "分",
+      "tag": "作业完成"
+    }
+  ]
+}
